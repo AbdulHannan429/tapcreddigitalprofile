@@ -1,0 +1,6 @@
+{
+  "name": "Tapcreds",
+  "description": "Connect Instantly. Make Every Tap Count. Digital NFC visiting card for Tapcreds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
